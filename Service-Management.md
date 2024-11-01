@@ -1,0 +1,1 @@
+The Service Management API manages descriptions of APIs and configurations that control their access.
