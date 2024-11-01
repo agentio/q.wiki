@@ -6,4 +6,4 @@ It starts with a review of [[API Management]] and an aside discussing what's spe
 
 Then we look at Google's [[Service Infrastructure]] and the [[Envoy]] proxy.
 
-We use [[The q Tool]] to configure and demonstrate Service Infrastructure-based API management.
+We use the [[q]] tool to configure and demonstrate Service Infrastructure-based API management.
