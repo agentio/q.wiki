@@ -10,11 +10,11 @@ These APIs might be implemented using Google Cloud, but that's not necessary. Se
 
 Service Infrastructure is built on five public Google APIs.
 
-# The [[Service Management]] API manages descriptions of APIs and configurations that control their access.
-# The [[Service Control]] API is used to check API requests from consumers and to monitor requests and responses.
-# The [[API Keys]] API generates and manages API keys that consumers use to call APIs.
-# The [[Cloud Logging]] API allows applications to read logs describing API traffic.
-# The [[Cloud Monitoring]] API allows applications to read metrics describing API traffic.
+1. The [[Service Management]] API manages descriptions of APIs and configurations that control their access.
+2. The [[Service Control]] API is used to check API requests from consumers and to monitor requests and responses.
+3. The [[API Keys]] API generates and manages API keys that consumers use to call APIs.
+4. The [[Cloud Logging]] API allows applications to read logs describing API traffic.
+5. The [[Cloud Monitoring]] API allows applications to read metrics describing API traffic.
 
 A sixth API, [[Service Usage]], is used to control access to Google APIs within Google Cloud projects, and is used to obtain access to the other APIs listed above.
 
