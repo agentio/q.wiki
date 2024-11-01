@@ -1,10 +1,10 @@
-gRPC[https://en.wikipedia.org/wiki/GRPC] is an open source API framework that was created at Google and released in 2016.
+[gRPC](https://en.wikipedia.org/wiki/GRPC) is an open source API framework that was created at Google and released in 2016.
 It places constraints on API design that make it easier to produce and use high-performing APIs at scale.
 
-'''API Description.'''
+**API Description.**
 gRPC APIs are usually described with the Protocol Buffers language, and request and response messages use the Protocol Buffer binary encoding.
 
-'''API Implementation.'''
+**API Implementation.**
 gRPC clients and servers are more complex than other API implementations, so they are almost always built on generated code that is produced by tools that are usually open source. gRPC clients and server implementations are also complicated by using advanced networking technologies, including HTTP/2, streaming, and configurable automatic retry. To simplify API consumption, gRPC supports "transcoding", which provides a simpler HTTP/JSON interface to gRPC APIs that have appropriate annotations and follow style guidelines.
 
 gRPC adds additional expectations and opportunities for API management:
