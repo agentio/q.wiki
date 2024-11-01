@@ -1,0 +1,1 @@
+The Cloud Monitoring API allows applications to read metrics describing API traffic.
